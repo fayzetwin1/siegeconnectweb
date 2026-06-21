@@ -1,0 +1,41 @@
+.particles-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(255, 26, 64, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(255, 26, 64, 0.04) 0%, transparent 50%);
+}
+
+.particles-overlay::before,
+.particles-overlay::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(rgba(255, 26, 64, 0.4) 1px, transparent 1px),
+    radial-gradient(rgba(255, 26, 64, 0.2) 1px, transparent 1px);
+  background-size: 100px 100px, 60px 60px;
+  background-position: 0 0, 30px 30px;
+  opacity: 0.15;
+  animation: particle-drift 60s linear infinite;
+}
+
+.particles-overlay::after {
+  background-image: radial-gradient(var(--glass-alpha-10) 1px, transparent 1px);
+  background-size: 80px 80px;
+  animation-duration: 80s;
+  animation-direction: reverse;
+}
+
+@keyframes particle-drift {
+  0% { transform: translateY(0) translateX(0); }
+  100% { transform: translateY(-100px) translateX(-50px); }
+}

@@ -1,0 +1,154 @@
+:root, [data-theme="dark"] {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+
+  /* Color Strategy: Dark (Default) */
+  --bg-primary: #080305;
+  --bg-secondary: #13060a;
+  --bg-glass: rgba(19, 6, 10, 0.6);
+  --bg-glass-hover: rgba(25, 8, 13, 0.8);
+  
+  --ink-primary: #ffffff;
+  --ink-secondary: #a89498;
+  --ink-muted: #6b5c60;
+  
+  --accent-red: #ff1a40;
+  --accent-red-hover: #ff3355;
+  --accent-red-dim: rgba(255, 26, 64, 0.15);
+  
+  --border-glass: rgba(255, 255, 255, 0.05);
+  --glass-alpha-02: rgba(255, 255, 255, 0.02);
+  --glass-alpha-05: rgba(255, 255, 255, 0.05);
+  --glass-alpha-10: rgba(255, 255, 255, 0.1);
+  --glass-alpha-20: rgba(255, 255, 255, 0.2);
+  --glass-alpha-30: rgba(255, 255, 255, 0.3);
+  --shadow-color: rgba(8, 3, 5, 0.5);
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Onest", system-ui, sans-serif;
+  
+  /* Elevation & Shape */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+  
+  /* Z-Index Scale */
+  --z-background: -1;
+  --z-base: 1;
+  --z-content: 10;
+  --z-overlay: 100;
+  
+  --shadow-glow: 0 0 32px rgba(255, 26, 64, 0.2);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="light"] {
+  /* Color Strategy: Light */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --bg-glass-hover: rgba(244, 244, 245, 0.8);
+  
+  --ink-primary: #18181b;
+  --ink-secondary: #52525b;
+  --ink-muted: #a1a1aa;
+  
+  --accent-red: #ff1a40;
+  --accent-red-hover: #e6173a;
+  --accent-red-dim: rgba(255, 26, 64, 0.1);
+  
+  --border-glass: rgba(0, 0, 0, 0.06);
+  --glass-alpha-02: rgba(0, 0, 0, 0.02);
+  --glass-alpha-05: rgba(0, 0, 0, 0.05);
+  --glass-alpha-10: rgba(0, 0, 0, 0.1);
+  --glass-alpha-20: rgba(0, 0, 0, 0.2);
+  --glass-alpha-30: rgba(0, 0, 0, 0.3);
+  --shadow-color: rgba(0, 0, 0, 0.15);
+
+  --shadow-glow: 0 0 32px rgba(255, 26, 64, 0.15);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--ink-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--ink-secondary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Base Glass Card */
+.glass-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-glass);
+}
+
+/* Typography Utilities */
+.section-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 16px;
+  color: var(--ink-primary);
+}
+
+.section-subtitle {
+  color: var(--ink-secondary);
+  font-size: 1.15rem;
+  font-weight: 300;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.text-accent {
+  color: var(--accent-red);
+}
+
+.heading-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  color: inherit;
+}

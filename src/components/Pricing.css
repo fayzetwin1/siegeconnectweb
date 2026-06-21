@@ -1,0 +1,125 @@
+.pricing-section {
+  padding: 100px 5vw;
+  position: relative;
+  z-index: 10;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  flex: 1;
+  min-width: 320px;
+  max-width: 400px;
+  padding: 40px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card.popular {
+  transform: translateY(-16px);
+  border-color: var(--accent-red);
+  box-shadow: 0 0 32px var(--shadow-glow);
+  background: var(--glass-alpha-05);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent-red);
+  color: #fff;
+  padding: 4px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.plan-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--ink-secondary);
+}
+
+.plan-price-container {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.plan-price {
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: var(--font-display);
+  line-height: 1;
+}
+
+.plan-period {
+  color: var(--ink-muted);
+  font-size: 1rem;
+}
+
+.plan-desc {
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.plan-btn {
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+
+
+.plan-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.plan-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 768px) {
+  .pricing-card.popular {
+    transform: scale(1);
+  }
+  .pricing-card {
+    min-width: 100%;
+    padding: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing-section {
+    padding: 60px 5vw;
+  }
+  .pricing-card {
+    padding: 24px;
+  }
+}

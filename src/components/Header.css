@@ -1,0 +1,152 @@
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-glass);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-image {
+  height: 32px;
+  width: auto;
+  filter: drop-shadow(0 0 8px var(--shadow-glow));
+}
+
+.logo-text {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-item {
+  color: var(--ink-secondary);
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav-item:hover {
+  color: var(--ink-primary);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-toggle, .mode-switcher {
+  background: var(--glass-alpha-05);
+  border: 1px solid var(--border-glass);
+  color: var(--ink-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mode-switcher {
+  padding: 6px; /* Icon needs less padding */
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+}
+
+.lang-toggle:hover, .mode-switcher:hover {
+  color: var(--ink-primary);
+  background: var(--glass-alpha-10);
+  border-color: var(--glass-alpha-20);
+}
+
+.login-button {
+  background: var(--glass-alpha-05);
+  border: 1px solid var(--border-glass);
+  color: var(--ink-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.login-button:hover {
+  color: var(--ink-primary);
+  background: var(--glass-alpha-10);
+  border-color: var(--glass-alpha-20);
+}
+
+.telegram-button {
+  width: 34px;
+  height: 34px;
+  background: var(--glass-alpha-05);
+  border: 1px solid var(--border-glass);
+  color: var(--ink-secondary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.telegram-button:hover {
+  background: var(--glass-alpha-10);
+  border-color: var(--glass-alpha-20);
+  color: #24A1DE; /* Telegram Blue only on hover */
+}
+
+@media (max-width: 768px) {
+  .main-header {
+    padding: 16px;
+  }
+  .header-nav {
+    display: none;
+  }
+  .header-left {
+    gap: 16px;
+  }
+  .header-left .logo-text {
+    display: none;
+  }
+  .login-button {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+}

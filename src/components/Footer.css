@@ -1,0 +1,131 @@
+.main-footer {
+  border-top: 1px solid var(--border-glass);
+  padding: 80px 5vw 0;
+  margin-top: 64px;
+  background: var(--bg-primary);
+  position: relative;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.footer-top-grid {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  max-width: 380px;
+}
+
+.footer-desc {
+  color: var(--ink-secondary);
+  margin-top: 24px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.footer-links-grid {
+  display: flex;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+
+.link-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.group-title {
+  font-family: var(--font-body);
+  color: var(--ink-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+.link-group a {
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.link-group a:hover {
+  color: var(--ink-primary);
+}
+
+.external-icon {
+  opacity: 0.5;
+  transition: opacity 0.2s ease;
+}
+
+.link-group a:hover .external-icon {
+  opacity: 1;
+}
+
+.footer-divider {
+  max-width: 1200px;
+  margin: 64px auto 32px;
+  height: 1px;
+  background: var(--border-glass);
+}
+
+.footer-copyright {
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  margin-bottom: 64px;
+}
+
+.copyright-link {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.copyright-link:hover {
+  color: var(--ink-primary);
+}
+
+.footer-watermark {
+  text-align: center;
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: clamp(4rem, 15vw, 16rem);
+  line-height: 0.75;
+  color: var(--ink-primary);
+  opacity: 0.04;
+  user-select: none;
+  pointer-events: none;
+  text-transform: lowercase;
+  letter-spacing: -0.05em;
+  margin-bottom: -1.5%;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .footer-top-grid {
+    flex-direction: column;
+    gap: 48px;
+  }
+  .footer-links-grid {
+    gap: 40px;
+    flex-direction: column;
+  }
+  .group-title {
+    display: none; /* Hide empty titles on mobile if they stack */
+  }
+  .link-group:first-child .group-title {
+    display: block;
+  }
+}
